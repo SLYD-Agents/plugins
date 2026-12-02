@@ -1,0 +1,14 @@
+{
+  "name": "slyd",
+  "metadata": {"description": "SLYD CPU rental tools and agent instructions."},
+  "owner": {
+    "name": "SLYD"
+  },
+  "plugins": [
+    {
+      "name": "slyd-rentals",
+      "source": "./plugins/slyd-rentals",
+      "description": "Discover SLYD workspaces, check a free quote, and use the public rental tools."
+    }
+  ]
+}

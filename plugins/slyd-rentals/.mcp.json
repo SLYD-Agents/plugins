@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slyd-rentals": {
+      "type": "http",
+      "url": "https://rent.slyd.ai/mcp"
+    }
+  }
+}

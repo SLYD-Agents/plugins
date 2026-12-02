@@ -1,0 +1,9 @@
+{
+  "name": "slyd-rentals",
+  "version": "1.1.0",
+  "description": "Discover live CPU rentals, request free quotes, and manage a wallet-authorized workspace.",
+  "author": {
+    "name": "SLYD"
+  },
+  "homepage": "https://rent.slyd.ai/connect"
+}
