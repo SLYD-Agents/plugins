@@ -1,10 +1,22 @@
 {
   "name": "slyd-rentals",
-  "version": "1.1.0",
-  "description": "Discover live CPU rentals, request free quotes, and manage a wallet-authorized workspace.",
+  "version": "1.1.1",
+  "description": "Run Python on a CSV and get a file back for 0.01 USDC on Base. Request a free quote or compare hourly CPU workspaces.",
   "author": {
-    "name": "SLYD"
+    "name": "SLYD Group Inc.",
+    "url": "https://slyd.com"
   },
   "homepage": "https://rent.slyd.ai/connect",
-  "privacyPolicyUrl": "https://slyd.com/privacy-policy"
+  "privacyPolicyUrl": "https://slyd.com/privacy-policy",
+  "displayName": "SLYD Compute Rentals",
+  "keywords": [
+    "python",
+    "csv",
+    "sandbox",
+    "code-execution",
+    "compute"
+  ],
+  "repository": "https://github.com/SLYD-Agents/plugins",
+  "documentationUrl": "https://rent.slyd.ai/connect",
+  "supportUrl": "https://github.com/SLYD-Agents/plugins/issues"
 }
