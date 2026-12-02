@@ -1,6 +1,8 @@
 {
   "name": "slyd",
-  "metadata": {"description": "SLYD CPU rental tools and agent instructions."},
+  "metadata": {
+    "description": "Live compute availability and free CSV job quotes for Claude."
+  },
   "owner": {
     "name": "SLYD"
   },
@@ -8,7 +10,7 @@
     {
       "name": "slyd-rentals",
       "source": "./plugins/slyd-rentals",
-      "description": "Discover SLYD workspaces, check a free quote, and use the public rental tools."
+      "description": "Get a free price quote for running Python on a small CSV and check current compute availability."
     }
   ]
 }

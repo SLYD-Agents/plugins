@@ -1,6 +1,6 @@
-# SLYD Rentals for Claude
+# SLYD Compute Rentals for Claude
 
-Run Python on a small CSV and get a file back. One offline Python standard-library job costs **0.01 USDC on Base**. You can request a free quote and check hourly workspace availability without connecting a wallet.
+Get a free quote for running Python on a small CSV, or check how many compute slots are available. One CSV job is listed at **0.01 USDC on Base**. Looking up the price is free.
 
 ## Install in Claude Code
 
@@ -9,6 +9,13 @@ claude plugin marketplace add SLYD-Agents/plugins
 claude plugin install slyd-rentals@slyd
 ```
 
-Start a new Claude session and ask, "Get a free quote to total cents by region in this CSV. Stop at the quote." The tool sends your CSV, Python source and output filename to the rental service when it requests the quote. Use a small synthetic file to try it. A paid run requires a compatible wallet and authorization to spend.
+In a new session, ask “What would it cost to run Python on a 12 KB CSV and total cents by region? My budget is one cent.” The plugin reads the live catalog and returns the price, available slots and job limits. Your CSV stays with you.
 
-[Connection guide](https://rent.slyd.ai/connect) | [CSV example](https://rent.slyd.ai/examples/csv) | [Privacy policy](https://slyd.com/privacy-policy)
+| Tool | What it returns |
+| --- | --- |
+| `quote_python_csv` | Current price per job, payment network, availability and workload limits |
+| `check_availability` | Current slot count for each listed compute offer |
+
+Both tools take an empty object. The plugin is read-only. Checkout is a separate service.
+
+[Privacy policy](https://slyd.com/privacy-policy) · [Plugin support](https://github.com/SLYD-Agents/plugins/issues)

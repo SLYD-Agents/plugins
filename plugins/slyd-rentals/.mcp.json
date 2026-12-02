@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "slyd-rentals": {
+    "slyd-compute-quotes": {
       "type": "http",
-      "url": "https://rent.slyd.ai/mcp"
+      "url": "https://rent.slyd.ai/mcp/quotes"
     }
   }
 }
